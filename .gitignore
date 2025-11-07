@@ -1,0 +1,21 @@
+# Node.js
+node_modules/
+.env
+
+# Python
+_pycache_/
+*.pyc
+venv/
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Logs / Build
+logs/
+*.log
+dist/
+build/
+
+# VS Code settings
+.vscode/
